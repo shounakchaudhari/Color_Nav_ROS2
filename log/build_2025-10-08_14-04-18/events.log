@@ -1,0 +1,48 @@
+[0.000000] (-) TimerEvent: {}
+[0.000083] (turtle_stop) JobQueued: {'identifier': 'turtle_stop', 'dependencies': OrderedDict()}
+[0.000101] (turtle_stop) JobStarted: {'identifier': 'turtle_stop'}
+[0.099610] (-) TimerEvent: {}
+[0.199874] (-) TimerEvent: {}
+[0.300119] (-) TimerEvent: {}
+[0.400388] (-) TimerEvent: {}
+[0.447468] (turtle_stop) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/turtle_stop', 'build', '--build-base', '/home/student/ros2_ws/build/turtle_stop/build', 'install', '--record', '/home/student/ros2_ws/build/turtle_stop/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/student/ros2_ws/src/turtle_stop', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'LANGUAGE': 'en_IN:en', 'USER': 'student', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/student', 'OLDPWD': '/home/student/ros2_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1817', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'humble', 'LOGNAME': 'student', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'student', 'TERM': 'xterm-256color', 'GAZEBO_MODEL_PATH': ':/opt/ros/humble/share/turtlebot3_gazebo/models', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'ROS_LOCALHOST_ONLY': '1', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/PC-09:@/tmp/.ICE-unix/1797,unix/PC-09:/tmp/.ICE-unix/1797', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/a90b1a6e_9ba3_4129_ac85_0392f80a1441', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.WSW4D3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'GNOME_TERMINAL_SERVICE': ':1.148', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/humble', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/student/ros2_ws/build/turtle_stop', 'TURTLEBOT3_MODEL': 'waffle', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/student/ros2_ws/build/turtle_stop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'VTE_VERSION': '6800'}, 'shell': False}
+[0.500537] (-) TimerEvent: {}
+[0.584569] (turtle_stop) StdoutLine: {'line': b'running egg_info\n'}
+[0.584877] (turtle_stop) StdoutLine: {'line': b'creating ../../build/turtle_stop/turtle_stop.egg-info\n'}
+[0.585094] (turtle_stop) StdoutLine: {'line': b'writing ../../build/turtle_stop/turtle_stop.egg-info/PKG-INFO\n'}
+[0.585167] (turtle_stop) StdoutLine: {'line': b'writing dependency_links to ../../build/turtle_stop/turtle_stop.egg-info/dependency_links.txt\n'}
+[0.585206] (turtle_stop) StdoutLine: {'line': b'writing entry points to ../../build/turtle_stop/turtle_stop.egg-info/entry_points.txt\n'}
+[0.585237] (turtle_stop) StdoutLine: {'line': b'writing requirements to ../../build/turtle_stop/turtle_stop.egg-info/requires.txt\n'}
+[0.585270] (turtle_stop) StdoutLine: {'line': b'writing top-level names to ../../build/turtle_stop/turtle_stop.egg-info/top_level.txt\n'}
+[0.585387] (turtle_stop) StdoutLine: {'line': b"writing manifest file '../../build/turtle_stop/turtle_stop.egg-info/SOURCES.txt'\n"}
+[0.586124] (turtle_stop) StdoutLine: {'line': b"reading manifest file '../../build/turtle_stop/turtle_stop.egg-info/SOURCES.txt'\n"}
+[0.587023] (turtle_stop) StdoutLine: {'line': b"writing manifest file '../../build/turtle_stop/turtle_stop.egg-info/SOURCES.txt'\n"}
+[0.587124] (turtle_stop) StdoutLine: {'line': b'running build\n'}
+[0.587167] (turtle_stop) StdoutLine: {'line': b'running build_py\n'}
+[0.587202] (turtle_stop) StdoutLine: {'line': b'creating /home/student/ros2_ws/build/turtle_stop/build\n'}
+[0.587236] (turtle_stop) StdoutLine: {'line': b'creating /home/student/ros2_ws/build/turtle_stop/build/lib\n'}
+[0.587268] (turtle_stop) StdoutLine: {'line': b'creating /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop\n'}
+[0.587302] (turtle_stop) StdoutLine: {'line': b'copying turtle_stop/stop_at_x.py -> /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop\n'}
+[0.587360] (turtle_stop) StdoutLine: {'line': b'copying turtle_stop/__init__.py -> /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop\n'}
+[0.587401] (turtle_stop) StdoutLine: {'line': b'running install\n'}
+[0.587431] (turtle_stop) StdoutLine: {'line': b'running install_lib\n'}
+[0.587889] (turtle_stop) StdoutLine: {'line': b'creating /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop\n'}
+[0.587964] (turtle_stop) StdoutLine: {'line': b'copying /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop/stop_at_x.py -> /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop\n'}
+[0.588001] (turtle_stop) StdoutLine: {'line': b'copying /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop/__init__.py -> /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop\n'}
+[0.588168] (turtle_stop) StdoutLine: {'line': b'byte-compiling /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop/stop_at_x.py to stop_at_x.cpython-310.pyc\n'}
+[0.588397] (turtle_stop) StdoutLine: {'line': b'byte-compiling /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop/__init__.py to __init__.cpython-310.pyc\n'}
+[0.588478] (turtle_stop) StdoutLine: {'line': b'running install_data\n'}
+[0.588546] (turtle_stop) StdoutLine: {'line': b'creating /home/student/ros2_ws/install/turtle_stop/share/ament_index\n'}
+[0.588596] (turtle_stop) StdoutLine: {'line': b'creating /home/student/ros2_ws/install/turtle_stop/share/ament_index/resource_index\n'}
+[0.588631] (turtle_stop) StdoutLine: {'line': b'creating /home/student/ros2_ws/install/turtle_stop/share/ament_index/resource_index/packages\n'}
+[0.588664] (turtle_stop) StdoutLine: {'line': b'copying resource/turtle_stop -> /home/student/ros2_ws/install/turtle_stop/share/ament_index/resource_index/packages\n'}
+[0.588717] (turtle_stop) StdoutLine: {'line': b'copying package.xml -> /home/student/ros2_ws/install/turtle_stop/share/turtle_stop\n'}
+[0.588758] (turtle_stop) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.589673] (turtle_stop) StdoutLine: {'line': b'Copying ../../build/turtle_stop/turtle_stop.egg-info to /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop-0.0.0-py3.10.egg-info\n'}
+[0.590009] (turtle_stop) StdoutLine: {'line': b'running install_scripts\n'}
+[0.600691] (-) TimerEvent: {}
+[0.602067] (turtle_stop) StdoutLine: {'line': b'Installing stop_at_x script to /home/student/ros2_ws/install/turtle_stop/lib/turtle_stop\n'}
+[0.602153] (turtle_stop) StdoutLine: {'line': b"writing list of installed files to '/home/student/ros2_ws/build/turtle_stop/install.log'\n"}
+[0.615716] (turtle_stop) CommandEnded: {'returncode': 0}
+[0.624149] (turtle_stop) JobEnded: {'identifier': 'turtle_stop', 'rc': 0}
+[0.624631] (-) EventReactorShutdown: {}

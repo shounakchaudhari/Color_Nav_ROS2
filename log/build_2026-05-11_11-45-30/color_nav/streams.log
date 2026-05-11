@@ -1,0 +1,39 @@
+[0.454s] Invoking command in '/home/student/ros2_ws/src/color_nav': PYTHONPATH=/home/student/ros2_ws/build/color_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/color_nav build --build-base /home/student/ros2_ws/build/color_nav/build install --record /home/student/ros2_ws/build/color_nav/install.log --single-version-externally-managed install_data
+[0.590s] running egg_info
+[0.590s] creating ../../build/color_nav/color_nav.egg-info
+[0.590s] writing ../../build/color_nav/color_nav.egg-info/PKG-INFO
+[0.590s] writing dependency_links to ../../build/color_nav/color_nav.egg-info/dependency_links.txt
+[0.590s] writing entry points to ../../build/color_nav/color_nav.egg-info/entry_points.txt
+[0.590s] writing requirements to ../../build/color_nav/color_nav.egg-info/requires.txt
+[0.590s] writing top-level names to ../../build/color_nav/color_nav.egg-info/top_level.txt
+[0.590s] writing manifest file '../../build/color_nav/color_nav.egg-info/SOURCES.txt'
+[0.591s] reading manifest file '../../build/color_nav/color_nav.egg-info/SOURCES.txt'
+[0.592s] writing manifest file '../../build/color_nav/color_nav.egg-info/SOURCES.txt'
+[0.592s] running build
+[0.592s] running build_py
+[0.592s] creating /home/student/ros2_ws/build/color_nav/build
+[0.592s] creating /home/student/ros2_ws/build/color_nav/build/lib
+[0.592s] creating /home/student/ros2_ws/build/color_nav/build/lib/color_nav
+[0.592s] copying color_nav/color_follower.py -> /home/student/ros2_ws/build/color_nav/build/lib/color_nav
+[0.592s] copying color_nav/__init__.py -> /home/student/ros2_ws/build/color_nav/build/lib/color_nav
+[0.592s] running install
+[0.592s] running install_lib
+[0.592s] creating /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav
+[0.592s] copying /home/student/ros2_ws/build/color_nav/build/lib/color_nav/color_follower.py -> /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav
+[0.592s] copying /home/student/ros2_ws/build/color_nav/build/lib/color_nav/__init__.py -> /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav
+[0.593s] byte-compiling /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav/color_follower.py to color_follower.cpython-310.pyc
+[0.593s] byte-compiling /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav/__init__.py to __init__.cpython-310.pyc
+[0.593s] running install_data
+[0.593s] creating /home/student/ros2_ws/install/color_nav/share/ament_index
+[0.593s] creating /home/student/ros2_ws/install/color_nav/share/ament_index/resource_index
+[0.593s] creating /home/student/ros2_ws/install/color_nav/share/ament_index/resource_index/packages
+[0.593s] copying resource/color_nav -> /home/student/ros2_ws/install/color_nav/share/ament_index/resource_index/packages
+[0.593s] copying package.xml -> /home/student/ros2_ws/install/color_nav/share/color_nav
+[0.593s] creating /home/student/ros2_ws/install/color_nav/share/color_nav/launch
+[0.593s] copying launch/color_nav.launch.py -> /home/student/ros2_ws/install/color_nav/share/color_nav/launch
+[0.593s] running install_egg_info
+[0.594s] Copying ../../build/color_nav/color_nav.egg-info to /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav-0.0.0-py3.10.egg-info
+[0.595s] running install_scripts
+[0.607s] Installing color_follower script to /home/student/ros2_ws/install/color_nav/lib/color_nav
+[0.607s] writing list of installed files to '/home/student/ros2_ws/build/color_nav/install.log'
+[0.620s] Invoked command in '/home/student/ros2_ws/src/color_nav' returned '0': PYTHONPATH=/home/student/ros2_ws/build/color_nav/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/color_nav build --build-base /home/student/ros2_ws/build/color_nav/build install --record /home/student/ros2_ws/build/color_nav/install.log --single-version-externally-managed install_data

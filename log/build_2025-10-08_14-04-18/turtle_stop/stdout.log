@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/turtle_stop/turtle_stop.egg-info
+writing ../../build/turtle_stop/turtle_stop.egg-info/PKG-INFO
+writing dependency_links to ../../build/turtle_stop/turtle_stop.egg-info/dependency_links.txt
+writing entry points to ../../build/turtle_stop/turtle_stop.egg-info/entry_points.txt
+writing requirements to ../../build/turtle_stop/turtle_stop.egg-info/requires.txt
+writing top-level names to ../../build/turtle_stop/turtle_stop.egg-info/top_level.txt
+writing manifest file '../../build/turtle_stop/turtle_stop.egg-info/SOURCES.txt'
+reading manifest file '../../build/turtle_stop/turtle_stop.egg-info/SOURCES.txt'
+writing manifest file '../../build/turtle_stop/turtle_stop.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/student/ros2_ws/build/turtle_stop/build
+creating /home/student/ros2_ws/build/turtle_stop/build/lib
+creating /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop
+copying turtle_stop/stop_at_x.py -> /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop
+copying turtle_stop/__init__.py -> /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop
+running install
+running install_lib
+creating /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop
+copying /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop/stop_at_x.py -> /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop
+copying /home/student/ros2_ws/build/turtle_stop/build/lib/turtle_stop/__init__.py -> /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop
+byte-compiling /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop/stop_at_x.py to stop_at_x.cpython-310.pyc
+byte-compiling /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/student/ros2_ws/install/turtle_stop/share/ament_index
+creating /home/student/ros2_ws/install/turtle_stop/share/ament_index/resource_index
+creating /home/student/ros2_ws/install/turtle_stop/share/ament_index/resource_index/packages
+copying resource/turtle_stop -> /home/student/ros2_ws/install/turtle_stop/share/ament_index/resource_index/packages
+copying package.xml -> /home/student/ros2_ws/install/turtle_stop/share/turtle_stop
+running install_egg_info
+Copying ../../build/turtle_stop/turtle_stop.egg-info to /home/student/ros2_ws/install/turtle_stop/lib/python3.10/site-packages/turtle_stop-0.0.0-py3.10.egg-info
+running install_scripts
+Installing stop_at_x script to /home/student/ros2_ws/install/turtle_stop/lib/turtle_stop
+writing list of installed files to '/home/student/ros2_ws/build/turtle_stop/install.log'

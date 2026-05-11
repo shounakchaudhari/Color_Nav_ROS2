@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/color_nav/color_nav.egg-info/PKG-INFO
+writing dependency_links to ../../build/color_nav/color_nav.egg-info/dependency_links.txt
+writing entry points to ../../build/color_nav/color_nav.egg-info/entry_points.txt
+writing requirements to ../../build/color_nav/color_nav.egg-info/requires.txt
+writing top-level names to ../../build/color_nav/color_nav.egg-info/top_level.txt
+reading manifest file '../../build/color_nav/color_nav.egg-info/SOURCES.txt'
+writing manifest file '../../build/color_nav/color_nav.egg-info/SOURCES.txt'
+running build
+running build_py
+copying color_nav/color_follower.py -> /home/student/ros2_ws/build/color_nav/build/lib/color_nav
+running install
+running install_lib
+copying /home/student/ros2_ws/build/color_nav/build/lib/color_nav/color_follower.py -> /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav
+byte-compiling /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav/color_follower.py to color_follower.cpython-310.pyc
+running install_data
+Sorry: IndentationError: unindent does not match any outer indentation level (color_follower.py, line 66)
+running install_egg_info
+removing '/home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav-0.0.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/color_nav/color_nav.egg-info to /home/student/ros2_ws/install/color_nav/lib/python3.10/site-packages/color_nav-0.0.0-py3.10.egg-info
+running install_scripts
+Installing color_follower script to /home/student/ros2_ws/install/color_nav/lib/color_nav
+writing list of installed files to '/home/student/ros2_ws/build/color_nav/install.log'
